@@ -1,2 +1,1 @@
-# 2025-MCM-Foul-Detection-and-Severity-classification
-MASTER'S PRACTICUM
+All of your source code (and other program resources) should be placed in this sub-directory.
